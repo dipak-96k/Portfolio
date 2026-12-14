@@ -70,11 +70,11 @@
     const run = demo.querySelector("[data-demo-start]");
     const reset = demo.querySelector("[data-demo-reset]");
     const samples = [
-      "Detect · A sample search request timed out after 100 ms.",
-      "Diagnose · The sample log shows a healthy lookup taking 180 ms, above the configured deadline.",
-      "Repair · The proposed change sets the sample deadline to 250 ms.",
-      "Verify · The simulated 180 ms lookup passes. A 300 ms lookup still times out as expected.",
-      "Recover · The sample service is healthy again."
+      "Detect · A simulated payment of 250 cents fails.",
+      "Diagnose · The logs point to the pricing rule. A missing discount may be the cause.",
+      "Repair · The local model proposes treating a missing discount as zero.",
+      "Verify · The original rule passes two of three tests. The proposed fix passes all three.",
+      "Recover · A reviewer approves the patch. Phoenix applies it and confirms three healthy traffic intervals."
     ];
     steps.forEach((el, i) => el.style.setProperty("--stage-delay", i * 800 + "ms"));
     let visible = !("IntersectionObserver" in window);
