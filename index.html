@@ -162,8 +162,60 @@
     <section id="projects" class="section" aria-labelledby="projects-title"><div class="wrap">
       <div class="work-head"><h2 id="projects-title">Work &amp; Projects</h2></div>
       <div class="project-grid">
+        <article class="project-card featured-project" id="twiggy-genie" aria-labelledby="twiggy-title">
+          <header class="entry-line"><p class="category">Full-stack development · MCP</p><span class="folio" aria-label="Project 1 of 8">01 <span>/ 08</span></span></header>
+          <div class="card-cover">
+            <div class="card-copy">
+              <h3 id="twiggy-title">Twiggy Genie <span>— Conversational Food Ordering Platform</span></h3>
+              <p>I built a demo for finding restaurants, browsing menus, and placing simulated orders by chat or voice. It uses deterministic rules to parse supported requests and streams simulated delivery updates.</p>
+              <ul class="tags" aria-label="Technology stack"><li>TypeScript</li><li>React</li><li>Node.js</li><li>Express.js</li><li>MCP</li><li>PostgreSQL</li></ul>
+            </div>
+            <div class="card-media">
+              <img src="assets/twiggy-genie.webp" width="1671" height="941" alt="Twiggy Genie concept showing a vegetarian request under ₹300, a silver serving dish with a chat bubble, and a ₹249 cart preview." loading="lazy">
+            </div>
+          </div>
+          <div class="card-links">
+            <!-- Replace the disabled buttons with links when the Live Demo and GitHub URLs are available. -->
+            <button type="button" disabled aria-describedby="twiggy-links"><i data-icon="expand"></i>Live Demo</button>
+            <button type="button" disabled aria-describedby="twiggy-links"><i data-icon="github"></i>GitHub</button>
+            <span id="twiggy-links">Both links pending</span>
+          </div>
+          <details class="project-details">
+            <summary>Read the Twiggy Genie case study</summary>
+            <div class="case-study">
+              <div>
+                <h4>The problem</h4>
+                <p>A diner might need a vegetarian meal within a budget and a delivery deadline. A restaurant can match the search even when the dish the diner chooses misses one of those requirements.</p>
+              </div>
+              <div>
+                <h4>How ordering works</h4>
+                <p>I built the web interface, commerce backend, MCP server, ordering logic, and evaluation workflow. The rule-based parser recognizes dietary, allergen, budget, spice, and delivery-time preferences expressed in supported phrases, including some in Hinglish.</p>
+              </div>
+              <div>
+                <h4>Architecture</h4>
+                <p>I built the React interface with Vite and used the browser’s Web Speech APIs for voice input and output. The TypeScript backend uses Node.js, Express.js, PostgreSQL, and Zod. Server-Sent Events carry live updates to the browser.</p>
+              </div>
+              <div>
+                <h4>Ordering through MCP</h4>
+                <p>I used the official Model Context Protocol (MCP) TypeScript SDK to expose typed tools to external clients. They can search restaurants, browse menus, update and preview carts, check out, track orders, and cancel them.</p>
+              </div>
+              <div>
+                <h4>Cart and checkout</h4>
+                <p>The demo supports group orders and suggests items based on past orders. The backend checks dietary restrictions, allergens, restaurant availability, and applicable budget limits. Checkout requires an expiring confirmation ID tied to the user who previewed the cart.</p>
+              </div>
+              <div>
+                <h4>Checking the selected dish’s ETA</h4>
+                <p>A restaurant’s quickest dish might arrive on time even if the diner’s choice would be late. I made the ordering logic compare the selected dish’s estimated arrival time with the diner’s deadline.</p>
+              </div>
+              <div class="case-results">
+                <h4>Evaluation results</h4>
+                <p>In a recorded local run, all <strong>40 supplied intents</strong> passed the current assertions, with <strong>zero counted constraint violations</strong>. A separate live run passed <strong>15 independent MCP test cases</strong>.</p>
+              </div>
+            </div>
+          </details>
+        </article>
         <article class="project-card" id="phoenix-ai" aria-labelledby="phoenix-title">
-          <header class="entry-line"><p class="category">Agentic AI · AIOps</p><span class="folio" aria-label="Project 1 of 7">01 <span>/ 07</span></span></header>
+          <header class="entry-line"><p class="category">Agentic AI · AIOps</p><span class="folio" aria-label="Project 2 of 8">02 <span>/ 08</span></span></header>
           <div class="card-cover">
             <div class="card-copy">
               <h3 id="phoenix-title">Phoenix AI <span>— AI-Assisted Service Recovery</span></h3>
@@ -196,7 +248,7 @@
           </details>
         </article>
         <article class="project-card">
-          <header class="entry-line"><p class="category">Computer vision · IoT</p><span class="folio" aria-label="Project 2 of 7">02 <span>/ 07</span></span></header>
+          <header class="entry-line"><p class="category">Computer vision · IoT</p><span class="folio" aria-label="Project 3 of 8">03 <span>/ 08</span></span></header>
           <div class="card-cover">
             <div class="card-copy"><h3>SafeRail Vision</h3><p>A railway safety prototype that combines camera, radar, and ultrasonic sensing to flag track hazards. National Top 5 finalist at SAP Code Unnati.</p></div>
             <div class="card-media"><video class="rail-video" controls playsinline preload="none" poster="assets/saferail-schematic.webp" aria-label="SafeRail Vision project demonstration">
@@ -208,7 +260,7 @@
           <div class="card-links"><a class="project-link" href="https://github.com/dipak-96k/SafeRail"><i data-icon="github"></i>Project code</a><a href="https://drive.google.com/file/d/15sk0YrCKPqKOuFapkcssRdj4J0u-tgCD/view?usp=sharing">Watch on Google Drive</a></div>
         </article>
         <article class="project-card">
-          <header class="entry-line"><p class="category">Sports analytics · Business intelligence</p><span class="folio" aria-label="Project 3 of 7">03 <span>/ 07</span></span></header>
+          <header class="entry-line"><p class="category">Sports analytics · Business intelligence</p><span class="folio" aria-label="Project 4 of 8">04 <span>/ 08</span></span></header>
           <div class="card-cover">
             <div class="card-copy"><h3>IPL InsightX</h3><p>Modeled IPL data in Power Query and wrote DAX measures to follow team standings, player performance, and Orange Cap and Purple Cap winners by season.</p></div>
             <div class="card-media"><a aria-label="Open full-size IPL InsightX dashboard" class="report-preview" href="assets/ipl-insightx.webp" rel="noopener" target="_blank"><img alt="IPL InsightX dashboard with Orange Cap, Purple Cap, and team standings" loading="lazy" src="assets/ipl-insightx.webp"/><span class="expand"><i data-icon="expand"></i></span></a></div>
@@ -217,7 +269,7 @@
           <div class="card-links"><a class="project-link" href="https://github.com/dipak-96k/DA_PowerBI_IPL-InsightX-Cricket-Analytics-Dashboard"><i data-icon="github"></i>Dashboard &amp; data</a></div>
         </article>
         <article class="project-card">
-          <header class="entry-line"><p class="category">Retail analytics · Business intelligence</p><span class="folio" aria-label="Project 4 of 7">04 <span>/ 07</span></span></header>
+          <header class="entry-line"><p class="category">Retail analytics · Business intelligence</p><span class="folio" aria-label="Project 5 of 8">05 <span>/ 08</span></span></header>
           <div class="card-cover">
             <div class="card-copy"><h3>RetailSense</h3><p>Explored 3,900+ transactions to understand customer spending. SQL queries compare subscribers and other shoppers, and a Power BI dashboard breaks down buying patterns.</p></div>
             <div class="card-media"><a aria-label="Open full-size RetailSense dashboard" class="report-preview" href="assets/retailsense.webp" rel="noopener" target="_blank"><img alt="RetailSense Power BI dashboard for customer shopping behavior" loading="lazy" src="assets/retailsense.webp"/><span class="expand"><i data-icon="expand"></i></span></a></div>
@@ -227,9 +279,9 @@
         </article>
       </div>
       <div class="more-projects">
-        <article><span class="folio" aria-label="Project 5 of 7">05 <span>/ 07</span></span><div><h3>FinRisk360</h3><p>Analyzed 490K+ banking records to explore credit risk, churn, and fraud using Random Forest and Power BI.</p><div class="inline-links"><a href="assets/finrisk360.webp" target="_blank" rel="noopener">View dashboard</a><a href="https://github.com/dipak-96k/FinRisk360-Banking-Risk-Customer-Analytics">Analysis &amp; reports</a></div></div></article>
-        <article><span class="folio" aria-label="Project 6 of 7">06 <span>/ 07</span></span><div><h3>AlertEye</h3><p>Object detection with real-time voice alerts.</p><div class="inline-links"><a href="https://drive.google.com/drive/folders/16H4JnLX5zG8dJ-MM1vOE0gm_r0iUp3JK?usp=sharing">Watch demo</a><a href="https://github.com/dipak-96k/AlertEye">Code</a></div></div></article>
-        <article><span class="folio" aria-label="Project 7 of 7">07 <span>/ 07</span></span><div><h3>Zudio Data Analysis</h3><p>An Excel workbook exploring retail sales data.</p><div class="inline-links"><a href="https://github.com/dipak-96k/Zudio-Data-Analysis/blob/main/Zudio%20Data%20Analysis.xlsx">View workbook</a><a href="https://github.com/dipak-96k/Zudio-Data-Analysis">Dataset</a></div></div></article>
+        <article><span class="folio" aria-label="Project 6 of 8">06 <span>/ 08</span></span><div><h3>FinRisk360</h3><p>Analyzed 490K+ banking records to explore credit risk, churn, and fraud using Random Forest and Power BI.</p><div class="inline-links"><a href="assets/finrisk360.webp" target="_blank" rel="noopener">View dashboard</a><a href="https://github.com/dipak-96k/FinRisk360-Banking-Risk-Customer-Analytics">Analysis &amp; reports</a></div></div></article>
+        <article><span class="folio" aria-label="Project 7 of 8">07 <span>/ 08</span></span><div><h3>AlertEye</h3><p>Object detection with real-time voice alerts.</p><div class="inline-links"><a href="https://drive.google.com/drive/folders/16H4JnLX5zG8dJ-MM1vOE0gm_r0iUp3JK?usp=sharing">Watch demo</a><a href="https://github.com/dipak-96k/AlertEye">Code</a></div></div></article>
+        <article><span class="folio" aria-label="Project 8 of 8">08 <span>/ 08</span></span><div><h3>Zudio Data Analysis</h3><p>An Excel workbook exploring retail sales data.</p><div class="inline-links"><a href="https://github.com/dipak-96k/Zudio-Data-Analysis/blob/main/Zudio%20Data%20Analysis.xlsx">View workbook</a><a href="https://github.com/dipak-96k/Zudio-Data-Analysis">Dataset</a></div></div></article>
       </div>
       <p class="repository-link"><a class="project-link" href="https://github.com/dipak-96k?tab=repositories">All repositories</a></p>
     </div></section>
