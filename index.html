@@ -75,8 +75,9 @@
           <p>Savitribai Phule Pune University (SPPU)</p>
         </article>
         <div class="about-copy">
-          <p>I’m Dipak Sirsath, an AI Engineer based in Hyderabad. As an intern at Hasman Software Solutions, I build voice and image tools with FastAPI and the OpenAI SDK. Seven people use the dictation feature I shipped. I also test whether our search retrieves the right passages from company documents.</p>
-          <p>Before Hasman, I spent six months as a Data Analyst Trainee, using SQL to answer business questions and Power BI to visualize the results. My latest project, Phoenix AI, traces software failures and tests fixes before recovery. SafeRail Vision, my railway hazard detector, placed in the national top five at SAP Code Unnati.</p>
+          <p>I’m Dipak Sirsath, an AI Engineer based in Hyderabad. As an intern at Hasman Software Solutions, I build voice and image features and evaluate document search. Seven people use the dictation tool I shipped.</p>
+          <p>My latest project is Twiggy Genie, a food-ordering demo I built from the chat interface to the checkout API. It uses rules to interpret text and voice requests. When a diner asks for delivery within 30 minutes, it checks the estimated arrival time of the dish they choose.</p>
+          <p>I also built Phoenix AI to test fixes for a simulated payment service. My railway hazard detector, SafeRail Vision, placed in the national top five at SAP Code Unnati.</p>
           <p>I’m open to roles in AI Engineering, Data Engineering, and Data Analytics.</p>
         </div>
       </div>
@@ -105,27 +106,28 @@
       </div>
       <div class="skill-panels">
         <article class="skill-panel" id="skills-ai">
-          <div class="skill-visual" aria-hidden="true"><div class="skill-ring"><span class="ring-mark"><i data-icon="cpu"></i></span><strong>Python</strong></div></div>
-          <div class="skill-details"><h3>AI Engineer</h3><p>Phoenix AI traces failures and tests fixes. At Hasman, I build document search and speech tools.</p>
+          <div class="skill-visual" aria-hidden="true"><div class="skill-ring"><span class="ring-mark"><i data-icon="cpu"></i></span><strong>TypeScript &amp; MCP</strong></div></div>
+          <div class="skill-details"><h3>AI Engineer</h3><p>I built Twiggy Genie’s React interface and exposed its ordering tools to external clients through the Model Context Protocol (MCP).</p>
             <ul class="tech-list">
+              <li data-note="I used the MCP TypeScript SDK to build typed tools for menu search, cart previews, and simulated checkout.">TypeScript &amp; MCP</li>
               <li data-note="Building services, handling data, and writing tests.">Python</li>
               <li data-note="FinRisk360 uses Scikit-learn and Random Forest for banking risk analysis.">Machine Learning &amp; Deep Learning</li>
               <li data-note="Local language models in Phoenix AI and the OpenAI SDK at Hasman.">Generative AI &amp; LLMs</li>
               <li data-note="Embeddings and vector search retrieve relevant passages from documents.">RAG &amp; Vector Databases</li>
-              <li data-note="LangGraph, Agents SDK, and MCP connect models to tools and verification steps.">Agentic AI</li>
+              <li data-note="I use LangGraph in Phoenix AI and the OpenAI Agents SDK at Hasman.">Agentic AI</li>
               <li data-note="FastAPI serves voice and image features at Hasman.">FastAPI &amp; REST APIs</li>
               <li data-note="Docker packages services. Prometheus tracks application metrics in Phoenix AI.">LLMOps, Docker &amp; Cloud Deployment</li>
-              <li data-note="Text-to-speech, audio transcription, and image generation at Hasman.">Speech &amp; Image Generation</li>
+              <li data-note="I used browser Web Speech APIs for voice input and output in Twiggy Genie and built image generation at Hasman.">Speech &amp; Image Generation</li>
               <li data-note="Retrieval evaluation checks the relevance of passages. My Python testing toolkit includes pytest.">Model Evaluation &amp; Testing</li>
             </ul>
             <p class="tech-note" aria-live="polite" hidden></p>
           </div>
         </article>
         <article class="skill-panel" id="skills-engineer">
-          <div class="skill-visual" aria-hidden="true"><div class="skill-ring"><span class="ring-mark"><i data-icon="database"></i></span><strong>Advanced SQL</strong></div></div>
-          <div class="skill-details"><h3>Data Engineer</h3><p>For RetailSense, I loaded retail transactions into Databricks and used SQL to compare buying patterns.</p>
+          <div class="skill-visual" aria-hidden="true"><div class="skill-ring"><span class="ring-mark"><i data-icon="database"></i></span><strong>Advanced SQL &amp; PostgreSQL</strong></div></div>
+          <div class="skill-details"><h3>Data Engineer</h3><p>I built Twiggy Genie’s ordering backend with Node.js, Express.js, and PostgreSQL. Server-Sent Events stream simulated delivery updates to the browser.</p>
             <ul class="tech-list">
-              <li data-note="Joins, aggregations, and window functions for relational data, including PostgreSQL.">Advanced SQL</li>
+              <li data-note="I used PostgreSQL for Twiggy Genie and SQL queries in Databricks to compare buying patterns in RetailSense.">Advanced SQL &amp; PostgreSQL</li>
               <li data-note="Transforming records with Python and distributed DataFrames.">Python &amp; PySpark</li>
               <li data-note="Extract, transform, then load validated records into storage.">ETL</li>
               <li data-note="Extract, load, then transform data in the warehouse.">ELT</li>
@@ -134,16 +136,17 @@
               <li data-note="RetailSense uses Databricks and Delta tables for retail transactions.">Databricks</li>
               <li data-note="Cloud storage and compute for data pipelines.">Azure</li>
               <li data-note="Storing and querying document-oriented data.">MongoDB Atlas</li>
-              <li data-note="Checking duplicates, missing values, and inconsistent records before analysis.">Data Quality &amp; Validation</li>
+              <li data-note="I used Zod to validate inputs. Twiggy Genie checks dietary restrictions, allergens, availability, and budget limits on the server.">Data Quality &amp; Validation</li>
             </ul>
             <p class="tech-note" aria-live="polite" hidden></p>
           </div>
         </article>
         <article class="skill-panel" id="skills-analyst">
           <div class="skill-visual" aria-hidden="true"><div class="skill-ring"><span class="ring-mark"><i data-icon="chart"></i></span><strong>Advanced SQL</strong></div></div>
-          <div class="skill-details"><h3>Data Analyst</h3><p>I used Power BI and DAX to compare IPL seasons and SQL to explore customer spending in RetailSense.</p>
+          <div class="skill-details"><h3>Data Analyst</h3><p>I evaluated how well Twiggy Genie followed ordering constraints. I also used Power BI and DAX to compare IPL seasons and SQL to analyze retail spending.</p>
             <ul class="tech-list">
               <li data-note="RetailSense compares shopping behavior across groups of customers.">Advanced SQL</li>
+              <li data-note="All 40 supplied intents passed the local checks with zero counted constraint violations. A separate live run passed 15 independent MCP tests.">Evaluation Metrics</li>
               <li data-note="Cleaning and validating datasets and exploring Zudio retail sales.">Advanced Excel</li>
               <li data-note="IPL InsightX uses DAX measures for team standings and player performance.">Power BI &amp; DAX</li>
               <li data-note="Pandas and NumPy help prepare tabular data and calculate numerical summaries.">Python</li>
