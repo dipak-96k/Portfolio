@@ -101,11 +101,6 @@ h1 { font-size: clamp(2.8rem, 6.8vw, 5.25rem); line-height: 1.05; letter-spacing
 .featured-project .card-media { background: #0c0c0d; }
 .featured-project .card-media img { mix-blend-mode: lighten; }
 .featured-project .card-links { row-gap: 8px; }
-.featured-project .card-links button:disabled {
-  display: inline-flex; align-items: center; gap: .45em; padding: 8px 14px;
-  color: #b2b8ba; border: 1px solid #464646; background: transparent;
-  font-size: .94rem; cursor: default; opacity: 1;
-}
 .project-card details { padding-inline: var(--card-inset); background: #131313; border-top: 1px solid #302c2a; }
 .project-card summary { cursor: pointer; list-style: none; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: .95rem; }
 .project-card summary::-webkit-details-marker { display: none; }
